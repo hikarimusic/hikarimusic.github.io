@@ -77,13 +77,14 @@ pre {
 ### Pain
 
 * Acetaminophen 500mg QID PO
+* Acetaminophen 1000mg Q6HPRN IF (100mL, run 15min)
 * Naproxen 250mg BID PO
 * Celecoxib 200mg QD PO
+* Pregabalin 150mg QD PO
 * Tramadol/Acetaminophen 37.5mg/325mg QID PO
-* Acetaminophen 1000mg Q6HPRN IF (100mL, run 15min)
 * Tramadol 100mg Q6HPRN IF (NS 100mL, run 60min)
 * Nalbuphine 5mg Q4HPRN IV
-* Morphine-soln 10mg Q4HPRN PO
+* Morphine 10mg Q4HPRN PO
 * Morphine 5mg Q4HPRN IV
 {: .notice--info}
 
@@ -125,6 +126,7 @@ pre {
 * Cre
 * EKG
 * Amlodipine 5mg QD PO
+* Hydralazine 10mg BID PO
 * Captopril 25mg TID PO
 * Labetalol 20mg PRN IV (repeat Q10min)
 * Nicardipine 20mg QD IF (NS 100mL, run 5ml/hr)
@@ -225,13 +227,17 @@ pre {
 * Dimethicone 40mg TID PO
 * Buscopan 20 mg Q6HPRN IV
 
-### Vomiting
+### Nausea & Vomiting
 
 * Na, K, Ca, Mg
-* Metoclopramide 10mg STAT IV
-* Metoclopramide 3.84mg TID PO
-* Prochloperazine 5mg Q4HPRN IM
-* Prochlorperazine 5mg TID PO
+* Metoclopramide 10mg Q8HPRN IV
+* Metoclopramide 3.84mg TIDPRN PO
+* Prochloperazine 5mg Q8HPRN IM
+* Prochlorperazine 5mg TIDPRN PO
+* Granisetron 3mg QDPRN IV
+* Granisetron 1mg BIDPRN PO
+* Olanzapine 5mg HSPRN LZ
+* Betamethasone 4mg QDPRN IV
 * NS 500mL STAT IF (120min)
 
 ###  Diarrhea
@@ -312,17 +318,18 @@ pre {
 
 ### Hyponatremia
 
-* Sodium chloride 0.9% 1000 mL STAT IF (run 240 min)
-* Sodium chloride 3% 100 mL STAT IF (run 10 min)
+* Diet add sodium
+* Normal-saline 500mL STAT IF (run 240min)
 
 ### Hypercalcemia
 
-* Normal saline 1000 mL STAT IF (run 120 min)
-* Furosemide 20 mg STAT IV
+* Normal-saline 3000 mL QD IF (run 1440min)
+* Furosemide 20mg Q8H IV
+* Calcitonin 200U Q12H IF (NS 500mL, run 360min)
 
 ### Hypomagnesemia
 
-* Magnesium sulfate 16 mEq STAT IF (in NS 100 mL, run 60 min)
+* Magnesium sulfate 32 mEq STAT IF (NS 100 mL, run 60 min)
 
 ### Acute Kidney Injury
 
@@ -376,7 +383,7 @@ pre {
 ### Bleeding
 
 * Tranexamic-acid 250mg TID PO
-* Tranexamic-acid 500 mg Q8H IF (in D5W 100 mL, run 20 min)
+* Tranexamic-acid 750mg Q8H IF (D5W 100mL, run 20min)
 
 ## Infectious
 
@@ -392,8 +399,6 @@ pre {
 * Acetaminophen 500mg Q6HPRN PO
 * Cefuroxime 1500mg Q8H IV
 * Ceftriaxone 1000mg Q12H IV
-* Ceftazidime 2000mg Q8H IV
-* Cefoperazone 2000mg Q12H IV
 * Piperacillin 4000mg Q6H IF (NS 100 mL, run 60min)
 * Cefepime 2000mg Q8H IF (NS 100 mL, run 60min)
 * Eertapenem 1000mg QD IF (NS 100 mL, run 60min)
@@ -418,14 +423,16 @@ pre {
 * CBC, DC
 * Urinalysis, Urine culture
 * Cr, BUN
+* Cefuroxime 250mg Q12H IV
 * TMP/SMX 160/800 mg Q12H PO
 * Ciprofloxacin 400 mg Q12H IF (run 60 min)
 * Ceftriaxone 1000 mg Q12H IV
 * Piperacillin/tazobactam 3000 mg Q6H IF (in NS 100 mL, run 30 min)
 
-### Intra-abdominal infection
+### Biliary tract infection
 
 * Flumarin 1000mg Q8H IV
+* Cefoperazone 2000mg Q12H IV
 * Piperacillin 4000mg Q6H IF (NS 100 mL, run 60min)
 * Metronidazole 500mg Q8H IF (100mL, run 60min)
 
@@ -442,7 +449,11 @@ pre {
 
 ## Immune
 
-### Allergy
+### Allergic rhinitis
+
+* Levoceterizine 5mg HS PO
+
+### Drug allergy
 
 * Diphenhydramine 30mg STAT IV
 * Hydrocortisone 100mg STAT IV
@@ -451,9 +462,10 @@ pre {
 
 * Epinephrine 0.5mg STAT SC
 
-### Allergic rhinitis
+### Autoimmune disease
 
-* Levoceterizine 5mg HS PO
+* Methylprednisolone 1mg/kg QD IV
+* TMP/SMX 160/800mg BID PO
 
 ## Neurological
 
@@ -486,6 +498,7 @@ pre {
 * Na, K, Ca, Mg
 * CBC, DC
 * ABG/VBG
+* Ammonia
 * CT brain (without contrast)
 * Thiamine 100 mg STAT IV
 * Dextrose 50% 40 mL STAT IV
