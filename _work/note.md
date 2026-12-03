@@ -21,6 +21,13 @@ pre {
 
 ## Internal Medicine
 
+### Endocrine
+
+**Discharge**
+```text
+病人因上述疾病，於西元[]年[]月[]日至本院內科部病房住院，於西元[]年[]月[]日接受[]試驗（[] test），於西元[]年[]月[]日出院，宜持續於門診追蹤治療。
+```
+
 ### Oncology
 
 **Admission**

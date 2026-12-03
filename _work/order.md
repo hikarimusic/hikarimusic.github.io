@@ -327,6 +327,11 @@ pre {
 * Furosemide 20mg Q8H IV
 * Calcitonin 200U Q12H IF (NS 500mL, run 360min)
 
+### Hypocalcemia
+
+* Calcium carbontate 1g QD PO
+* Calcium gluconate 9.3 mEq STAT IF (in NS 100 mL, run 120 min)
+
 ### Hypomagnesemia
 
 * Magnesium sulfate 32 mEq STAT IF (NS 100 mL, run 60 min)
@@ -411,8 +416,9 @@ pre {
 * CBC, DC
 * Sputum stain + culture
 * Chest X-ray
-* Amoxicillin/clavulanate 1000 mg Q12H PO
+* Amoxicillin 1000 mg Q12H PO
 * Doxycycline 100 mg Q12H PO
+* Ampicillin 1000mg Q6H IV
 * Ceftriaxone 1000 mg Q12H IV
 * Azithromycin 500 mg QD PO
 * Levofloxacin 750 mg QD IF (run 90 min)
@@ -440,6 +446,7 @@ pre {
 
 * CBC, DC
 * Wound culture
+* Amoxicillin 1000mg BID PO
 * Cefalexin 500 mg QID PO
 * Doxycycline 100 mg Q12H PO
 * Cefazolin 1000 mg Q8H IV
@@ -565,6 +572,10 @@ pre {
 ### Otitis externa
 
 * Ofloxacin 5 gtt Q12H E
+
+### Oral thrush
+
+* Nystatin 4mL Q6H PO
 
 ### Foreign body
 
