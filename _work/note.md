@@ -30,20 +30,24 @@ pre {
 
 ### Rheumatology
 
-**Discharg**
+**Discharge**
 ```text
-After admission, the patient's general condition was stable. The record of rituximab infusion on [] is as following:
+After admission, {his/her} general condition was stable. The record of rituximab infusion was as following: 
 
-Premedication :
-. SoluMedrol 100 mg
-Rituximab infusion rate :
-. 25cc/hr x 1 hr
-. 50 cc/hr x 1 hr
-. 75cc/hr till the end
-Acute allergy reaction: nil
-Rescue medication: nil
+Premedication: SoluMedrol [] mg, diphenhydramine [] mg
+Rituximab: {Mabthera/Rixathon} [] mg
+Infusion rate: 
+. 25 cc/hr x [] hr
+. 50 cc/hr x [] hr
+. 75 cc/hr till the end
+Acute allergy reaction
+. Urticaria : 
+. Angioedema : 
+Rescue medication: 
+. Vena [] mg 
+. Solu-medrol [] mg
 
-After treatment, the patient's condition was generally stationary, and will be discharge with OPD follow up.
+After treatment, the patient's condition was generally stationary, and was discharged with OPD follow up.
 ```
 
 ### Oncology
