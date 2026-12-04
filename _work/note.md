@@ -28,6 +28,24 @@ pre {
 病人因上述疾病，於西元[]年[]月[]日至本院內科部病房住院，於西元[]年[]月[]日接受[]試驗（[] test），於西元[]年[]月[]日出院，宜持續於門診追蹤治療。
 ```
 
+### Rheumatology
+
+**Discharg**
+```text
+After admission, the patient's general condition was stable. The record of rituximab infusion on [] is as following:
+
+Premedication :
+. SoluMedrol 100 mg
+Rituximab infusion rate :
+. 25cc/hr x 1 hr
+. 50 cc/hr x 1 hr
+. 75cc/hr till the end
+Acute allergy reaction: nil
+Rescue medication: nil
+
+After treatment, the patient's condition was generally stationary, and will be discharge with OPD follow up.
+```
+
 ### Oncology
 
 **Admission**
