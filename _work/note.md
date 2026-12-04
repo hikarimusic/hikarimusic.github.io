@@ -25,6 +25,9 @@ pre {
 
 **Discharge**
 ```text
+After admission, {his/her} lab data was within normal range and {he/she} denied symptoms of []. [] test was performed on []. {His/Her} general condition was stable, and {he/she} was discharged on [] with OPD follow-up.
+```
+```text
 病人因上述疾病，於西元[]年[]月[]日至本院內科部病房住院，於西元[]年[]月[]日接受[]試驗（[] test），於西元[]年[]月[]日出院，宜持續於門診追蹤治療。
 ```
 
@@ -40,14 +43,17 @@ Infusion rate:
 . 25 cc/hr x [] hr
 . 50 cc/hr x [] hr
 . 75 cc/hr till the end
-Acute allergy reaction
-. Urticaria : 
-. Angioedema : 
+Acute allergy reaction:
+. Urticaria: 
+. Angioedema: 
 Rescue medication: 
 . Vena [] mg 
 . Solu-medrol [] mg
 
 After treatment, the patient's condition was generally stationary, and was discharged with OPD follow up.
+```
+```text
+病人因上述原因，於西元[]年[]月[]日至本院內科部一般病房住院，於西元[]年[]月[]日接受靜脈注射自費藥物 ([] []mg) 治療，於西元[]年[]月[]日出院，出院後宜於門診持續追蹤治療。
 ```
 
 ### Oncology
