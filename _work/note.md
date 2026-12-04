@@ -37,18 +37,14 @@ After admission, {his/her} lab data was within normal range and {he/she} denied 
 ```text
 After admission, {his/her} general condition was stable. The record of rituximab infusion was as following: 
 
-Premedication: SoluMedrol [] mg, diphenhydramine [] mg
+Premedication: Solu-medrol [] mg, diphenhydramine [] mg
 Rituximab: {Mabthera/Rixathon} [] mg
 Infusion rate: 
-. 25 cc/hr x [] hr
-. 50 cc/hr x [] hr
-. 75 cc/hr till the end
-Acute allergy reaction:
-. Urticaria: 
-. Angioedema: 
-Rescue medication: 
-. Vena [] mg 
-. Solu-medrol [] mg
+. [] cc/hr x [] hr
+. [] cc/hr x [] hr
+. [] cc/hr till the end
+Acute allergy reaction: nil {urticaria} {angioedema}
+Rescue medication: nil {diphenhydramine [] mg} {solu-medrol [] mg}
 
 After treatment, the patient's condition was generally stationary, and was discharged with OPD follow up.
 ```
