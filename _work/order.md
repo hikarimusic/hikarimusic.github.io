@@ -501,11 +501,11 @@ pre {
 
 ### Consciousness change
 
-* One-touch sugar
-* Na, K, Ca, Mg
 * CBC, DC
 * ABG/VBG
+* Na, K, Ca, Mg
 * Ammonia
+* One-touch sugar
 * CT brain (without contrast)
 * Thiamine 100 mg STAT IV
 * Dextrose 50% 40 mL STAT IV

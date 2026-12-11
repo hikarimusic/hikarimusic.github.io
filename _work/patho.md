@@ -21,32 +21,124 @@ pre {
 
 ## Stomach
 
+**Hyperplastic polyp**
+```text
+Macro
+. Broad based polyp
+
+Micro
+. Elongated/dilated gastric pits, lined by foveolar epithelium
+. Edematous lamina propria, inflammatory infiltrate
+```
+
+**Fundic gland polyp**
+```text
+Macro
+. Dome-shaped polyp
+
+Micro
+. Cystically dilated glands, lined by chief/parietal cells
+```
+
+**Adenoma**
+```text
+Macro
+. Elevated/flat lesions
+
+Micro
+. [Intestinal] Elongated hyperchromatic nuclei, Paneth/globet cells
+. [Foveolar] Oval hyperchromatic nuclei, columnar epithelium
+
+Stain
+. [Intestinal] MUC2 (+), MUC5AC (-)
+. [Foveolar] MUC5AC (+), MUC2 (-)
+```
+
 **Adenocarcinoma**
 ```text
 Macro
-. [Intestinal] Polypoid, fungating, or ulcerated mass
+. [Intestinal] Polypoid/fungating/ulcerated mass
 . [Diffuse] Thickened wall, flattened rugae (linitis plastica)
 
 Micro
-. [Intestinal] Columnar or cuboidal cells, gland formation
-. [Diffuse] Decohesive cells, marked desmoplasia, signet-ring cells
+. [Intestinal] Columnar/cuboidal neoplastic cells, gland formation
+. [Diffuse] Decohesive neoplastic cells, desmoplasia, signet-ring cells
 
-IHC
+Stain
 . CK7 (+), CK20 (+/-), CDX2 (+/-)
 . ER (-), PR (-)
 
-NGS
-. [EBV] PIK3CA mut, CIMP
-. [MSI] MLH1 meth, MSI
-. [GS] CDH1 mut, RHOA mut
-. [CIN] TP53 mut, RTK amp
+Gene
+. [EBV] PIK3CA mutation, CIMP
+. [MSI] MLH1 hypermethylation, MSI
+. [GS] CDH1 mutation, RHOA mutation
+. [CIN] TP53 mutation, RTK amplification
 ```
 
 **Neuroendocrine tumor**
 ```text
 Macro
-. [Type I]: Multiple polyps or nodules, atrophic mucosa
-. [Type II]: Multiple polyps or nodules, hypertrophic mucosa
-. [Type III]: Single tumor, ulceration
+. Polyps/nodules
 
+Micro
+. Uniform neoplastic cells in nests/trabeculae, round/oval nuclei, salt-and-pepper chromatin
+. [Type I] Atrophic background mucosa
+. [Type II] Hyperplastic background mucosa
+. [Type III] Normal background mucosa
+
+Stain
+. Synaptophysin (+), chromogranin A (+)
+. CK7 (-), CK20 (-)
+
+Gene
+. MEN1 mutation
+```
+
+**Gastrointestinal stromal tumor**
+```text
+Macro
+. Well-circumscribed intramural mass
+
+Micro
+. [Spindle] Fascicles of spindle cells
+. [Epithelioid] Sheets/nests of round cells
+
+Stain
+. KIT (+), DOG1 (+), CD34 (+)
+. S100 (-), SDHB (-/+)
+
+Gene
+. KIT mutation, PDGFRA mutation, SDH mutation
+```
+
+**Extranodal marginal zone lymphoma (MALT lymphoma)**
+```text
+Macro
+. Mass/erythema/ulcer
+
+Micro
+. Sheets of neoplastic small lymphocytes, lymphoepithelial lesions
+
+Stain
+. CD20 (+), CD5 (-), CD10 (-), CD43 (+/-)
+
+Gene
+. t(11;18) BIRC3-MALT1, t(14;18) IGH-MALT1
+```
+
+**Diffuse large B-cell lymphoma**
+```text
+Macro
+. Exophytic/ulcerated mass
+
+Micro
+. Sheets of neoplastic large lymphocytes, frequent mitosis/apoptosis
+
+Stain
+. CD20 (+), CD79a (+)
+. [GCB] CD10 (+), BCL6 (+), MUM1 (-)
+. [ABC] CD10 (-), BCL6 (-), MUM1 (+)
+
+Gene
+. BCL2 translocation, BCL6 translocation, TP53 mutation
 ```
