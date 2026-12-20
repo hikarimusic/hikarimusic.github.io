@@ -112,7 +112,7 @@ pre {
 * Na, K, Ca, Mg
 * TSH
 * EKG
-* Bisoprolol 2.5mg BID PO
+* Bisoprolol 2.5mg QD PO
 * Diltiazem 12.5mg STAT IF (NS 100mL, run 100min)
 * Amiodarone 150mg QD IF (D5W 100mL, run 30min)
 * Amiodarone 900mg QD cIF (D5W 500mL, run 1440min)
@@ -308,7 +308,8 @@ pre {
 ### Hypokalemia
 
 * 12-lead EKG
-* Potassium gluconate 40 mEq STAT PO
+* Potassium gluconate 20 mEq BID PO
+* Potassium chloride 10 mEq QID PO
 * Potassium chloride 40 mEq STAT IF (in NS 500 mL, run 360 min)
 
 ### Hypernatremia
@@ -404,8 +405,8 @@ pre {
 * Acetaminophen 500mg Q6HPRN PO
 * Cefuroxime 1500mg Q8H IV
 * Ceftriaxone 1000mg Q12H IV
+* Cefepime 2000mg Q8H IV
 * Piperacillin 4000mg Q6H IF (NS 100 mL, run 60min)
-* Cefepime 2000mg Q8H IF (NS 100 mL, run 60min)
 * Eertapenem 1000mg QD IF (NS 100 mL, run 60min)
 * Meropenem 1000mg Q8H IF (NS 100 mL, run 60min)
 * Anidulafungin 100mg QD IF (NS 130mL, run 90min)
@@ -449,7 +450,9 @@ pre {
 * Amoxicillin 1000mg BID PO
 * Cefalexin 500 mg QID PO
 * Doxycycline 100 mg Q12H PO
+* Ampicillin 2000mg Q6H IV
 * Cefazolin 1000 mg Q8H IV
+* Oxacillin 1000mg Q6H IV
 * Teicoplanin 600mg QD IF (in NS 100 mL, run 30 min)
 * Incision & drainage
 

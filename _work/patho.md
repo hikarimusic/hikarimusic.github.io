@@ -142,3 +142,23 @@ Stain
 Gene
 . BCL2 translocation, BCL6 translocation, TP53 mutation
 ```
+
+## Colon
+
+**Hyperplastic polyp**
+```text
+Macro
+. Small sessile lesion
+
+Micro
+. Sawtooth gland, surface tufting
+. Without crypt distortion
+```
+
+**Adenoma**
+```text
+Macro
+. Pedunculated/sessile polyp
+
+Micro
+```
