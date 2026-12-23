@@ -198,15 +198,16 @@ pre {
 
 ### Respiratory failure
 
-* ABG/VBG
-* X-ray chest (standing)
-* O2 nasal cannula (1-5 L/min, titrate to SpO2 > 94%)
-* O2 simple mask (6-10 L/min, titrate to SpO2 > 94%)
-* O2 non-rebreathing mask (10-15 L/min, titrate to SpO2 > 94%)
-* High flow O2 cannula
-* BiPAP
-* Mechanical ventilator
-
+* ABG
+* Chest X-ray
+* SpO2 monitor
+* O2 nasal cannula (1-5 L/min, titrate SpO2>94%)
+* O2 simple mask (5-10 L/min, titrate SpO2>94%)
+* O2 non-rebreathing mask (10-15 L/min, titrate SpO2>94%)
+* High flow nasal cannula
+* Bilevel positive airway pressure
+* Endotracheal tube, mechanical ventilator
+{: .notice--info}
 
 ## Gastrointestinal
 
@@ -339,15 +340,14 @@ pre {
 
 ### Acute Kidney Injury
 
-* Cr, BUN
-* Na, K, Ca, P, Mg
-* ABG/VBG
+* Cre, BUN, Na (blood + urine)
+* Ultrasound (IVC, kidney)
 * Urinalysis
-* Echo (kidney, bladder)
-* Normal saline 500 mL STAT IF (run 120 min)
+* Record urine output
+* Normal-saline 500 mL QD IF (240 min)
+* Hold causative drugs
 * On Foley catheter
-* Consult nephro
-
+{: .notice--info}
 
 ## Metabolic
 

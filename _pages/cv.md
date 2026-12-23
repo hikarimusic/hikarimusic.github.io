@@ -23,6 +23,6 @@ author_profile: true
 
 ## Others
 
-Nation Rank 1, Taiwan Medical Licensing Examination (Step 2) [<i class="fas fa-external-link-alt"></i>](https://drive.google.com/file/d/1tbICLmvQhBCNG73DYudIp-HcF07xl55N/view?usp=sharing)
+Highest score, Taiwan Medical Licensing Examination (Step 2) [<i class="fas fa-external-link-alt"></i>](https://drive.google.com/file/d/1tbICLmvQhBCNG73DYudIp-HcF07xl55N/view?usp=sharing)
 
 Silver Medal, International Physics Olympiad (IPHO 2019) [<i class="fas fa-external-link-alt"></i>](https://ipho-unofficial.org/timeline/2019/individual#:~:text=Yeu-Guang%20Tung)
