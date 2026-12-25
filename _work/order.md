@@ -174,7 +174,7 @@ pre {
 * Chest X-ray
 * Chest CT (CTPA)
 * Furosemide 20mg Q6H IV
-* Mesna 200mg Q6H IH
+* Acetylcysteine 300mg Q6H IH
 * Ipratropium/salbutamol 0.5mg/2.5mg Q6H IH
 * O2 cannula/mask
 
